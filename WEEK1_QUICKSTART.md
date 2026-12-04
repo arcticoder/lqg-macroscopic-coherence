@@ -11,7 +11,7 @@
 ### Run the Predictions
 
 ```bash
-cd /home/sherri3/Code/asciimath/lqg-macroscopic-coherence
+cd <workspace>/lqg-macroscopic-coherence
 python -c "
 from src.phase_d.tier1_collective.n_scaling import week1_analytical_bounds
 week1_analytical_bounds()

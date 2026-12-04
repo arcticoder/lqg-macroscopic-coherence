@@ -395,7 +395,7 @@ For each N:
 
 ```bash
 # Day 1 (Oct 13, 2025)
-cd /home/sherri3/Code/asciimath/lqg-macroscopic-coherence
+cd <workspace>/lqg-macroscopic-coherence
 python run_week1_day1.py
 # Exit code: 0 ✅
 # Output: Analytical bounds for √N, N, N² scaling

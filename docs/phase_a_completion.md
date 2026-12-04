@@ -41,7 +41,7 @@ Implemented comprehensive infrastructure to **exhaust GR-based warp drive possib
 ## Quick Start
 
 ```bash
-cd /home/sherri3/Code/asciimath/lqg-macroscopic-coherence
+cd <workspace>/lqg-macroscopic-coherence
 source .venv/bin/activate
 cd src/phase_d/warp_eval
 

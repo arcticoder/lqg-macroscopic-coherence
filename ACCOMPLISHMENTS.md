@@ -327,7 +327,7 @@ This transforms philosophical speculation into specific research question.
 ## Running the Framework
 
 ```bash
-cd /home/sherri3/Code/asciimath/lqg-macroscopic-coherence
+cd <workspace>/lqg-macroscopic-coherence
 
 # Energy scaling analysis (the fundamental problem)
 python examples/energy_comparison_tables.py
